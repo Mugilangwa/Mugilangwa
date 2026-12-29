@@ -2,7 +2,7 @@
 
 **Full-Stack Software Developer | Mobile Application Engineer | AI Integration Enthusiast**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Building%20Practical%20Digital%20Solutions&fontSize=32&fontAlignY=38&color=gradient&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20AI%20Integration&descAlignY=58" alt="Daniel Hussein Mugilangwa profile banner" />
+<img src="./profile-banner.svg" alt="Daniel Hussein Mugilangwa - software engineer cyberpunk profile banner" />
 
 I'm a software developer based in Tanzania, focused on building practical digital solutions for real business operations. I work across web, backend, mobile, databases, and application deployment, with a growing interest in AI-powered automation and enterprise systems.
 
