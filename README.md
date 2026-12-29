@@ -31,6 +31,22 @@ Python, API integrations, Hugging Face, TensorFlow, PyTorch, workflow automation
 **Infrastructure and Tools**  
 Git, GitHub, Docker, Linux, Ubuntu, cPanel, AWS, Contabo, Heroku, PythonAnywhere
 
+## Featured Projects
+
+- [TriPoint](https://github.com/Mugilangwa/TriPoint) - Car rental and transportation platform.
+- [GWC Website](https://github.com/Mugilangwa/GWC-WEBITE) - Corporate construction website.
+- [awathNet](https://github.com/Mugilangwa/awathNet) - Network and voucher management system.
+- [globetra](https://github.com/Mugilangwa/globetra) - Transportation-related web application.
+- [gatepass](https://github.com/Mugilangwa/gatepass) - Gate pass and access management system.
+- [Huvika](https://github.com/Mugilangwa/huvika) - Public web application project.
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mugilangwa&show_icons=true&theme=tokyonight&hide_border=true" alt="Mugilangwa's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mugilangwa&layout=compact&theme=tokyonight&hide_border=true" alt="Mugilangwa's top languages" />
+</p>
+
 ## What I'm Working Toward
 
 I am continuing to develop as a software engineer in:
