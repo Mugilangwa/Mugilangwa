@@ -2,6 +2,8 @@
 
 **Full-Stack Software Developer | Mobile Application Engineer | AI Integration Enthusiast**
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Building%20Practical%20Digital%20Solutions&fontSize=32&fontAlignY=38&color=gradient&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20AI%20Integration&descAlignY=58" alt="Daniel Hussein Mugilangwa profile banner" />
+
 I'm a software developer based in Tanzania, focused on building practical digital solutions for real business operations. I work across web, backend, mobile, databases, and application deployment, with a growing interest in AI-powered automation and enterprise systems.
 
 ## About Me
@@ -13,23 +15,35 @@ I'm a software developer based in Tanzania, focused on building practical digita
 
 ## Tech Stack
 
-**Backend**  
-PHP, Laravel, Python, Django, Node.js, FastAPI
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-**Frontend**  
-JavaScript, Vue.js, HTML5, CSS3, Bootstrap
+**Backend:** PHP, Laravel, Python, Django, Node.js, FastAPI
 
-**Mobile**  
-Flutter, Dart, REST API integration, Firebase
+**Frontend:** JavaScript, Vue.js, HTML5, CSS3, Bootstrap
 
-**Databases**  
-MySQL, PostgreSQL, Firebase
+**Mobile:** Flutter, Dart, REST API integration, Firebase
 
-**AI and Automation**  
-Python, API integrations, Hugging Face, TensorFlow, PyTorch, workflow automation
+**Databases:** MySQL, PostgreSQL, Firebase
 
-**Infrastructure and Tools**  
-Git, GitHub, Docker, Linux, Ubuntu, cPanel, AWS, Contabo, Heroku, PythonAnywhere
+**AI and Automation:** Python, API integrations, Hugging Face, TensorFlow, PyTorch, workflow automation
+
+**Infrastructure and Tools:** Git, GitHub, Docker, Linux, Ubuntu, cPanel, AWS, Contabo, Heroku, PythonAnywhere
 
 ## Featured Projects
 
@@ -40,11 +54,23 @@ Git, GitHub, Docker, Linux, Ubuntu, cPanel, AWS, Contabo, Heroku, PythonAnywhere
 - [gatepass](https://github.com/Mugilangwa/gatepass) - Gate pass and access management system.
 - [Huvika](https://github.com/Mugilangwa/huvika) - Public web application project.
 
-## GitHub Stats
+## GitHub Dashboard
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mugilangwa&show_icons=true&theme=tokyonight&hide_border=true" alt="Mugilangwa's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mugilangwa&layout=compact&theme=tokyonight&hide_border=true" alt="Mugilangwa's top languages" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Mugilangwa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mugilangwa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mugilangwa's GitHub stats" />
+  <img src="https://github-readme-streak-stats.demolab.com?user=Mugilangwa&theme=tokyonight&hide_border=true" alt="Mugilangwa's contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mugilangwa&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Mugilangwa's top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mugilangwa&theme=tokyo-night&hide_border=true&area=true" alt="Mugilangwa's contribution activity graph" />
 </p>
 
 ## What I'm Working Toward
